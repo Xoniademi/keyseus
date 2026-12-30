@@ -1,0 +1,4 @@
+scope,job,key,expected_anchor
+north,WO-41,007,lathe-A
+north,WO-42,008,lathe-B
+south,WO-43,007,lathe-C
